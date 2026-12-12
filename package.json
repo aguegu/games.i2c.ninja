@@ -1,0 +1,42 @@
+{
+  "name": "games.i2c.ninja",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Games played with an I2C sensor: tilt a board with an IMU on it, over a USB-to-I2C bridge or a Dart over Bluetooth; atiic's drivers",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/sw.mjs",
+    "preview": "vite preview",
+    "lint": "eslint",
+    "test": "node --test \"test/*.test.js\"",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@stylistic/eslint-plugin": "5.10.0",
+    "@tailwindcss/vite": "4.3.4",
+    "@vitejs/plugin-vue": "6.0.10",
+    "eslint": "10.14.0",
+    "eslint-plugin-vue": "10.12.0",
+    "globals": "17.14.0",
+    "playwright-core": "1.66.0",
+    "tailwindcss": "4.3.4",
+    "vite": "8.3.5",
+    "workbox-build": "7.4.1"
+  },
+  "dependencies": {
+    "atiic": "github:aguegu/atiic#1.9.1",
+    "three": "0.187.0",
+    "vue": "3.5.44",
+    "vue-router": "5.4.0",
+    "workbox-window": "7.4.1"
+  },
+  "overrides": {
+    "minimatch": "11.0.4",
+    "workbox-build": {
+      "glob": "14.0.3"
+    }
+  }
+}

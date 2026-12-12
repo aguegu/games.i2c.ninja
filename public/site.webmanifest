@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "games.i2c.ninja: games played by tilting a sensor",
+  "short_name": "i2c games",
+  "description": "Games played by tilting an I2C sensor (an MPU-6050 on a USB-to-I2C bridge or a Dart over Bluetooth), or with the arrow keys. Works offline once visited.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#f8fafc",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/maskable-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
