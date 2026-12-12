@@ -40,4 +40,7 @@ games. Licence: PolyForm Noncommercial.
   `npm run smoke` all pass, and the screenshots looked at.
 - Nothing from other people's games without a licence that allows it.
 - Note each change in `releases.md`; the version in `package.json`.
+- Branches, as i2c.ninja: work on `next`; a release bumps `package.json`
+  and `releases.md`, passes every check, then fast-forwards `main` to
+  `next`. The repo is public.
 - Push, deploy and hosting (games.i2c.ninja) only on the owner's go.
