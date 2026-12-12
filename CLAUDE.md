@@ -43,4 +43,6 @@ games. Licence: PolyForm Noncommercial.
 - Branches, as i2c.ninja: work on `next`; a release bumps `package.json`
   and `releases.md`, passes every check, then fast-forwards `main` to
   `next`. The repo is public.
-- Push, deploy and hosting (games.i2c.ninja) only on the owner's go.
+- A push to `main` deploys to https://games.i2c.ninja (GitHub Pages,
+  `.github/workflows/pages.yml`, after lint, tests, build and smoke).
+- Push and releases only on the owner's go.

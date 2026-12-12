@@ -1,5 +1,17 @@
 # Releases
 
+## 0.1.1
+
+- **Published on GitHub Pages** at games.i2c.ninja, as i2c.ninja: every
+  push to `main` lints, tests, builds and runs the smoke test (the runner's
+  Chrome) before it deploys (`.github/workflows/pages.yml`); `404.html` is
+  the app, so any game's page opens directly (`scripts/spa404.mjs`).
+- **The icon in the header**, before the name.
+- **Updates** (npm-check-updates): Vue 3.5.47, Vue Router 5.7.1, Vite
+  8.4.2, Tailwind 4.3.5, ESLint 10.17.0 and its plugins, atiic 1.9.2.
+  `@stylistic/eslint-plugin` stays on 5: its 6 deprecates a rule of the
+  lint config i2c.ninja shares, so it goes with i2c.ninja.
+
 ## 0.1.0
 
 - **The platform**: Vite, Vue, Vue Router and Tailwind as i2c.ninja,

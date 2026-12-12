@@ -12,7 +12,7 @@ const { dark, toggle } = useTheme();
   <div class="flex min-h-screen flex-col bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100">
     <header class="border-b border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-800">
       <div class="mx-auto flex max-w-5xl items-center gap-4 px-4 py-3">
-        <RouterLink to="/" class="font-bold">games.i2c.ninja</RouterLink>
+        <RouterLink to="/" class="flex items-center gap-1.5 text-lg font-bold"><img src="/favicon.svg" alt="" class="h-7 w-7">games.i2c.ninja</RouterLink>
         <span class="flex-1" />
         <a href="https://i2c.ninja/" class="text-sm text-slate-500 hover:text-emerald-600 dark:text-slate-400">i2c.ninja</a>
         <button type="button" class="-mr-1 rounded p-1 text-slate-500 hover:bg-slate-100 hover:text-slate-800 dark:text-slate-400 dark:hover:bg-slate-700 dark:hover:text-slate-100" :title="dark ? 'Light mode' : 'Dark mode'" :aria-label="dark ? 'Switch to light mode' : 'Switch to dark mode'" @click="toggle">

@@ -1,5 +1,7 @@
 # games.i2c.ninja
 
+https://games.i2c.ninja
+
 Games played with an I2C sensor in your hand, as a PWA that works offline once visited: tilt a board with an
 MPU-6050 or MPU-6500 on it, over a USB-to-I²C bridge (an MCP2221A, a CH347
 or a CH341) or a Dart over Bluetooth. A sister of [i2c.ninja](https://i2c.ninja/),
